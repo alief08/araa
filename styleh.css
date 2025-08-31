@@ -1,0 +1,88 @@
+.home {
+    background-image: url(Desain\ tanpa\ judul\ \(1\).png);
+    background-size: cover;
+    min-height: 113vh;
+    margin-top: -5rem;
+    padding-top: 15rem;
+    padding-bottom: 5rem;
+}
+
+.home h2 {
+    color: palevioletred;
+    font-family: "Parisienne", cursive;
+    font-size: 4rem;
+    font-weight: bold;
+    margin-left: 60vh;
+}
+
+.home p {
+    color: black;
+    font-family: "Caveat Brush", cursive;
+    font-size: 1.1rem;
+    margin-left: 45vh;
+    
+}
+
+.info {
+    background-image: url(gallery.png);
+    background-size: cover;
+    min-height: 110vh;
+    padding-bottom: 5rem;
+}
+
+footer{
+    padding: 4rem;
+    background-color: palevioletred;
+    color: white;
+}
+
+footer a{
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+
+}
+
+/* Media Query */
+/* Extra Large */
+@media (max-width: 1200px){
+    .home .heart{
+        transform: translateX(-50%) translateY(45px);
+    }
+}
+
+/* Laptop */
+@media (max-width: 992px){
+    html {
+        font-size: 75%;
+    }
+
+    .home .heart{
+        display: none;
+    }
+}
+
+
+/* Tablet */
+@media (max-width: 768px){
+    html {
+        font-size: 65%;
+    }
+
+    .sticky-top{
+        overflow: hidden;
+    }
+
+    .mynavbar .nav-link {
+    font-size: 2rem;
+    text-align: center;
+}
+
+}
+
+/* mobile phone */
+@media (max-width: 576px){
+    html {
+        font-size: 60%;
+    }
+}
